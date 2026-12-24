@@ -1,134 +1,59 @@
 <div align="center">
 
-```
- ██╗  ██╗██████╗ ██╗███████╗██╗   ██╗ █████╗ ██████╗ ██╗███████╗██╗  ██╗
- ██║ ██╔╝██╔══██╗██║██╔════╝██║   ██║██╔══██╗██╔══██╗██║██╔════╝██║  ██║
- █████╔╝ ██████╔╝██║███████╗██║   ██║███████║██████╔╝██║███████╗███████║
- ██╔═██╗ ██╔══██╗██║╚════██║╚██╗ ██╔╝██╔══██║██╔══██╗██║╚════██║██╔══██║
- ██║  ██╗██║  ██║██║███████║ ╚████╔╝ ██║  ██║██║  ██║██║███████║██║  ██║
- ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝╚══════╝  ╚═══╝  ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝╚══════╝╚═╝  ╚═╝
-```
+<img alt="Krisvarish Venkatesan" src="./assets/hero.svg" width="100%" />
 
-**Making machines smarter so humans can chill.**
+<br />
+
+<p>
+  <a href="https://www.linkedin.com/in/krisvarish-venkatesan"><img src="./assets/link-linkedin.svg" alt="LinkedIn" width="144" /></a>
+  <a href="https://orcid.org/0009-0005-8582-8193"><img src="./assets/link-orcid.svg" alt="ORCID" width="144" /></a>
+  <a href="https://huggingface.co/datasets/Krisvarish/audio-steering-wavs"><img src="./assets/link-hf.svg" alt="Hugging Face" width="144" /></a>
+  <a href="https://leetcode.com/u/krisvarish"><img src="./assets/link-leetcode.svg" alt="LeetCode" width="144" /></a>
+  <a href="https://codeforces.com/profile/_kv_10_"><img src="./assets/link-codeforces.svg" alt="Codeforces" width="144" /></a>
+  <a href="mailto:kris7varish@gmail.com"><img src="./assets/link-email.svg" alt="Email" width="144" /></a>
+</p>
+
+<!-- Drop your chosen PDF from resume.zip at the repo root as resume.pdf -->
+<sub><a href="./resume.pdf">resume.pdf</a> &nbsp;·&nbsp; discord: <code>kris_10_</code></sub>
+
+<br /><br />
+
+<img alt="GitHub Stats" src="./assets/stats.svg" width="100%" />
+
+<br /><br />
+
+<img alt="365-Day Contribution City" src="./assets/city.svg" width="100%" />
 
 </div>
 
----
+<br />
 
-```bash
-krisvarish@github:~$ whoami
-ML Engineer | Data Scientist | Systems Builder
+### `~/selected-work`
 
-krisvarish@github:~$ interests
-→ machine learning systems
-→ computer vision
-→ natural language processing
-→ data-driven systems
-→ backend architecture
+| Project | Summary | Links |
+| :--- | :--- | :--- |
+| **[Sputnik Centinela](https://github.com/Krisvarish/sputnik-centinela)** | Orbital maneuver detection and forecasting on public satellite data | [Live](https://sputnik-centinela-web.onrender.com) · [Code](https://github.com/Krisvarish/sputnik-centinela) |
+| **[TTS Steering Audit](https://krisvarish-audio-steering-demo.static.hf.space/)** | Evaluation study on speaker-identity suppression in zero-shot TTS | [Demo](https://krisvarish-audio-steering-demo.static.hf.space/) · [Dataset](https://huggingface.co/datasets/Krisvarish/audio-steering-wavs) |
 
-krisvarish@github:~$ mindset
-→ data > assumptions
-→ automate repetitive work
-→ build intelligent systems
-```
+**Previously:** AI Research Intern at **Samsung R&D India (PRISM)** (on-device NLU).  
+**Writing:** Sole-author manuscript submitted to *Neurocomputing* (Dec 2026) · [ORCID](https://orcid.org/0009-0005-8582-8193)
 
-```bash
-krisvarish@github:~$ currently_learning
-→ scalable ML pipelines
-→ advanced computer vision
-→ distributed systems for AI
-```
+<details>
+<summary><code>earlier-projects/</code></summary>
 
----
+<br />
 
-## Things I Built
+- **[Traffic Prediction](https://github.com/krisvarish/Traffic-Prediction)** : time-series neural network for forecasting traffic patterns
+- **[Asteroid Classification](https://github.com/krisvarish/Asteroid-Classification-model)** : hazard classification using NASA datasets
+- **[Sign Language → Speech](https://github.com/krisvarish/SignLanguage-to-Speech)** : gesture-to-speech pipeline with CNN and emotion recognition
+- **[IdeaMeter](https://github.com/krisvarish/ideameter)** : statistical scoring model for startup ideas
 
-| Project | Description | Stack |
-|--------|-------------|-------|
-| **[Traffic Prediction System](https://github.com/krisvarish/Traffic-Prediction)** | Neural network predicting future traffic patterns from historical time-series data | `Deep Learning` `Neural Networks` `Time Series` |
-| **[Asteroid Classification](https://github.com/krisvarish/Asteroid-Classification-model)** | ML model classifying potentially hazardous asteroids using NASA datasets | `Scikit-Learn` `NASA API` `Classification` |
-| **[Sign Language → Speech](https://github.com/krisvarish/SignLanguage-to-Speech)** | Deep learning system converting sign language gestures into speech using CNN + emotion recognition | `TensorFlow` `Keras` `OpenCV` `CNN` |
-| **[IdeaMeter](https://github.com/krisvarish/ideameter)** | Statistical platform evaluating startup ideas using real-world datasets and decision modeling | `Statistics` `Data Science` `Modeling` |
+</details>
 
----
-
-## Tech Stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**AI / ML**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-
-**Web**
-
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Data Viz**
-
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C8CBF?style=flat-square&logo=python&logoColor=white)
-
-**Tools**
-
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=flat-square&logo=pycharm&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Colab](https://img.shields.io/badge/Colab-F9AB00?style=flat-square&logo=google-colab&logoColor=black)
-
-**Databases**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-
-**Cloud**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
-
----
-
-## Problem Solving
-
-
-[![LeetCode Stats](https://leetcard.jacoblin.cool/krisvarish?theme=dark&font=Fira%20Code&ext=heatmap)](https://leetcode.com/u/krisvarish)
-
-&nbsp;&nbsp;[→ LeetCode](https://leetcode.com/u/krisvarish) &nbsp;&nbsp; [→ Codeforces](https://codeforces.com/profile/krisvarish)
-
----
-
-## Find me around the internet
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/krisvarish-venkatesan)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/krisvarish)
-[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/_kv_10_)
-[![Resume](https://img.shields.io/badge/Resume-PDF-D00000?style=flat-square&logo=adobe-acrobat-reader&logoColor=white)](https://github.com/krisvarish/krisvarish/raw/main/Krisvarish_Venkatesan-résumé.pdf)
-[![Email](https://img.shields.io/badge/kris7varish@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:kris7varish@gmail.com)
-[![Discord](https://img.shields.io/badge/kris__10__-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/kris_10_)
-
----
+<br />
 
 <div align="center">
-<sub><code>krisvarish@github:~$ exit</code></sub>
+
+<img alt="krisvarish@github:~$ exit" src="./assets/footer.svg" width="100%" />
+
 </div>
