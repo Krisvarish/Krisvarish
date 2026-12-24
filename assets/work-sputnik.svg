@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 438 122" width="438" height="122" role="img" aria-label="Sputnik Centinela">
+  <rect x="0.8" y="0.8" width="436.4" height="120.4" rx="6" fill="#131922" stroke="#212a36" stroke-width="1.1"/>
+  <rect x="18" y="18" width="6" height="6" rx="1" fill="#00f0ff"/>
+  <text x="31" y="24" font-family="ui-monospace, 'JetBrains Mono', 'Fira Code', SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" font-weight="700" fill="#00f0ff" letter-spacing="0.9">ORBITAL ML</text>
+  <text x="420" y="26" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', 'Fira Code', SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#526378">↗</text>
+  <text x="18" y="50" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#f0f6fc">Sputnik Centinela</text>
+  <text x="18" y="70" font-family="ui-monospace, 'JetBrains Mono', 'Fira Code', SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" fill="#8b9cb3">Maneuver detection and conformal forecasting</text>
+  <text x="18" y="85" font-family="ui-monospace, 'JetBrains Mono', 'Fira Code', SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" fill="#8b9cb3">on public satellite telemetry.</text>
+  <text x="18" y="106" font-family="ui-monospace, 'JetBrains Mono', 'Fira Code', SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" fill="#526378">SGP4 · scikit-learn · FastAPI · React · Docker</text>
+</svg>

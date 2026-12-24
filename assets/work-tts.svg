@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 438 122" width="438" height="122" role="img" aria-label="TTS Steering Audit">
+  <rect x="0.8" y="0.8" width="436.4" height="120.4" rx="6" fill="#131922" stroke="#212a36" stroke-width="1.1"/>
+  <rect x="18" y="18" width="6" height="6" rx="1" fill="#ff2a6d"/>
+  <text x="31" y="24" font-family="ui-monospace, 'JetBrains Mono', 'Fira Code', SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" font-weight="700" fill="#ff2a6d" letter-spacing="0.9">AUDIO EVAL</text>
+  <text x="420" y="26" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', 'Fira Code', SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#526378">↗</text>
+  <text x="18" y="50" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#f0f6fc">TTS Steering Audit</text>
+  <text x="18" y="70" font-family="ui-monospace, 'JetBrains Mono', 'Fira Code', SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" fill="#8b9cb3">Evaluation study on speaker-identity</text>
+  <text x="18" y="85" font-family="ui-monospace, 'JetBrains Mono', 'Fira Code', SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" fill="#8b9cb3">suppression in zero-shot TTS.</text>
+  <text x="18" y="106" font-family="ui-monospace, 'JetBrains Mono', 'Fira Code', SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" fill="#526378">F5-TTS · X-Voice · Whisper · SpeechBrain</text>
+</svg>

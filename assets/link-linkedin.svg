@@ -1,8 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 152 54" width="152" height="54" role="img" aria-label="LinkedIn krisvarish-v">
-  <rect x="1" y="1" width="150" height="52" rx="4" fill="#0d1320" stroke="#294866" stroke-width="1.2"/>
-  <rect x="1" y="1" width="150" height="2" rx="1" fill="#00f0ff" opacity="0.85"/>
-  <rect x="12" y="12" width="18" height="16" rx="2.5" fill="#00f0ff" opacity="0.18" stroke="#00f0ff" stroke-width="0.9"/>
-  <text x="21" y="23.5" text-anchor="middle" font-family="ui-monospace, 'JetBrains Mono', 'Fira Code', SFMono-Regular, Menlo, Consolas, monospace" font-size="8.6" font-weight="800" fill="#00f0ff">in</text>
-  <text x="38" y="24" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#eef5ff">LinkedIn</text>
-  <text x="12" y="42" font-family="ui-monospace, 'JetBrains Mono', 'Fira Code', SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" fill="#7c91ab">krisvarish-v</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 52" width="144" height="52" role="img" aria-label="LinkedIn krisvarish-v">
+  <rect x="0.8" y="0.8" width="142.4" height="50.4" rx="6" fill="#131922" stroke="#212a36" stroke-width="1.1"/>
+  <rect x="11" y="11" width="18" height="16" rx="3" fill="#00f0ff" fill-opacity="0.14" stroke="#00f0ff" stroke-width="0.9" stroke-opacity="0.7"/>
+  <text x="20" y="22.5" text-anchor="middle" font-family="ui-monospace, 'JetBrains Mono', 'Fira Code', SFMono-Regular, Menlo, Consolas, monospace" font-size="8.4" font-weight="800" fill="#00f0ff">in</text>
+  <text x="36" y="23" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#f0f6fc">LinkedIn</text>
+  <text x="11" y="40.5" font-family="ui-monospace, 'JetBrains Mono', 'Fira Code', SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" fill="#8b9cb3">krisvarish-v</text>
 </svg>
